@@ -10,4 +10,9 @@ public class HelloController {
     public String home(){
         return "Hello welcome to Home page";
     }
+
+    @GetMapping("/welcome")
+    public  String welcome(){
+        return "Hello Welcome here";
+    }
 }
